@@ -1,0 +1,633 @@
+id,grupo,pr_number,comentario_original_en,comentario_traduzido_pt,sentimento_roberta,sentimento_vader,precodificacao_ia,categoria_confirmada_primeiro_autor,observacao_primeiro_autor,M1 Esfera/axiologia,M2 Contexto extraverbal,M3 Subentendido rompido,M4 Entonação avaliativa,M5 Compreensão ativa,M6 Polifonia/cotejo
+Q001,Controle (não negativo),49152,"Thanks for the review. Your suggestion was actually the first thing I tried. But the converter at this level doesn't have the ConversionService in its arsenal. And there was a non-null condition in the path that prevented it from getting to a deeper level, where the ConversionService is available. Do you want me to retry the solution and provide more info, or should I rather focus on fixing the build?","Obrigado pela revisão. Sua sugestão foi na verdade a primeira coisa que tentei. Mas o conversor neste nível não possui o ConversionService em seu arsenal. E havia uma condição não nula no caminho que o impedia de chegar a um nível mais profundo, onde o ConversionService está disponível. Você quer que eu tente a solução novamente e forneça mais informações ou devo me concentrar em consertar a compilação?",Positivo,Positivo,INFORMATIVO,INFORMATIVO,Mantido: relata tentativa/limitação técnica e pergunta o próximo passo.,False,True,False,False,True,False
+Q002,Controle (não negativo),47381,"Hey @snicoll see https://github.com/neo4j/neo4j-java-driver/pull/1707 from our colleague. 
+
+We had been unsure while adding it, the Maven manually is not 100% clear on this, at least there's nothing saying ""you must not include dependencies"" 
+
+We would love to hear your experience on that topic, though. 
+
+Please let us know if the declaration @meistermeier created in the Gradle file is enough or if we _must_ change this before the PR can go in. Thank you.","Olá @snicoll, consulte https://github.com/neo4j/neo4j-java-driver/pull/1707 do nosso colega. 
+
+Não tínhamos certeza ao adicioná-lo, o Maven manualmente não é 100% claro sobre isso, pelo menos não há nada dizendo ""você não deve incluir dependências"" 
+
+Adoraríamos ouvir sua experiência sobre esse assunto. 
+
+Informe-nos se a declaração @meistermeier criada no arquivo Gradle é suficiente ou se _devemos_ alterar isso antes que o PR possa entrar.",Positivo,Positivo,INFORMATIVO,INFORMATIVO,Mantido: compartilha referência e solicita avaliação/experiência.,False,False,False,False,False,True
+Q003,Controle (não negativo),46007,Thanks @philwebb 🙇 ,Obrigado @philwebb 🙇,Positivo,Positivo,AGRADECIMENTO,AGRADECIMENTO,Mantido: agradecimento direto.,False,False,False,True,False,False
+Q004,Controle (não negativo),45302,"Thanks very much, @nosan.","Muito obrigado, @nosan.",Positivo,Positivo,AGRADECIMENTO,AGRADECIMENTO,Mantido: agradecimento direto.,False,False,False,False,False,False
+Q005,Controle (não negativo),47692,"Thanks @likhith5697, but issue #47685 is already assigned so we can't accept contributions for it. ","Obrigado @likhith5697, mas o problema nº 47685 já foi atribuído, portanto não podemos aceitar contribuições para ele.",Neutro,Negativo,PROCESSUAL,RECUSA,Ajustado: recusa de contribuição prevalece sobre cortesia e atribuição de issue.,False,False,False,False,False,True
+Q006,Controle (não negativo),46210,"@wilkinsona I completely understand that more changes may be required to support Hibernate 7, but currently `spring-boot-autoconfigure` module does not even compile due to upstream change in https://github.com/spring-projects/spring-framework/issues/35111. ","@wilkinsona Eu entendo perfeitamente que mais mudanças podem ser necessárias para suportar o Hibernate 7, mas atualmente o módulo `spring-boot-autoconfigure` nem mesmo compila devido a alterações upstream em https://github.com/spring-projects/spring-framework/issues/35111.",Neutro,Positivo,DIAGNOSTICO,DIAGNOSTICO,Mantido: diagnóstico de falha de compilação por dependência/issue.,True,True,False,False,False,True
+Q007,Controle (não negativo),44952,"@blake-bauman We I looked at the PR I couldn't see an obvious way to tell if the `BlockingExecutionConfigurer` has been called. Looking again, we might be able to do that if `WebFluxConfigurationSupport.getBlockingExecutionConfigurer()` wasn't final. We could then return our own subclass and get access to `BlockingExecutionConfigurer.getExecutor()`. I'll open a Spring Framework issue to see if that's an option. ","@blake-bauman Nós olhamos o PR e não consegui ver uma maneira óbvia de saber se `BlockingExecutionConfigurer` foi chamado. Olhando novamente, poderíamos fazer isso se `WebFluxConfigurationSupport.getBlockingExecutionConfigurer()` não fosse final. Poderíamos então retornar nossa própria subclasse e obter acesso a `BlockingExecutionConfigurer.getExecutor()`. Vou abrir um problema do Spring Framework para ver se isso é uma opção.",Neutro,Neutro,DEBATE,DEBATE,Mantido: discussão técnica sobre API/subclasse e abertura de issue.,False,True,False,False,False,False
+Q008,Controle (não negativo),47172,"Thanks for the suggestion, but I don't think we should give this one property special treatment and I think it would be overwhelming to always mention the default for every property. The default value is already [available in the appendix](https://docs.spring.io/spring-boot/appendix/application-properties/index.html#application-properties.core.spring.lifecycle.timeout-per-shutdown-phase).","Obrigado pela sugestão, mas não acho que devamos dar tratamento especial a esta propriedade e acho que seria esmagador sempre mencionar o padrão para cada propriedade. O valor padrão já está [disponível no apêndice](https://docs.spring.io/spring-boot/appendix/application-properties/index.html#application-properties.core.spring.lifecycle.timeout-per-shutdown-phase).",Neutro,Positivo,RECUSA,RECUSA,Mantido: recusa tratamento especial para propriedade e aponta documentação.,False,False,False,True,True,True
+Q009,Controle (não negativo),49347,"@cetf9h please avoid opening another PR for this. I don't think the lambdas really make the code more readable.
+Also, before submitting a PR, you should ensure that you run the build locally and that your commits are signed for the DCO check. Thanks.","@cetf9h evite abrir outro PR para isso. Não acho que os lambdas realmente tornem o código mais legível.
+Além disso, antes de enviar um PR, você deve garantir que executou a compilação localmente e que seus commits foram assinados para a verificação do DCO. Obrigado.",Neutro,Positivo,RECUSA,RECUSA,Mantido: recusa mudança/novo PR prevalece sobre orientação de fluxo.,False,True,False,False,False,False
+Q010,Negativo (RoBERTa),44652,"I’m afraid we won’t add Ameria-based smoke tests to Spring Boot as it creates a cycle between the two projects.
+
+Unfortunately, I am still not convinced about the auto-start change either. Arguably Tomcat is wrong at the moment as it is partially started whereas Undertow and Jetty are correct as neither starts at all when autostart is false. Your change moves Jetty closer to tomcat which is in the wrong direction.
+
+Can we take a step back please? What’s the need for Jetty to be in a partially started state?","Receio que não adicionaremos testes de fumaça baseados em Ameria ao Spring Boot, pois isso cria um ciclo entre os dois projetos.
+
+Infelizmente, ainda não estou convencido sobre a mudança de inicialização automática. Indiscutivelmente, o Tomcat está errado no momento, pois foi parcialmente iniciado, enquanto Undertow e Jetty estão corretos, pois nenhum deles inicia quando a inicialização automática é falsa. Sua mudança aproxima o Jetty do Tomcat, que está na direção errada.
+
+Podemos dar um passo para trás, por favor? Qual é a necessidade do Jetty estar parcialmente iniciado?",Negativo,Negativo,RECUSA,RECUSA,Mantido: recusa adição/mudança com justificativa arquitetural.,False,False,True,True,False,False
+Q011,Negativo (RoBERTa),46653,"Thanks, @spencergibb.
+
+I'm not fully up-to-speed on the background here, but this feels a little out of place to me when considering the `WebMvcConfigurer` contract and the various sub-configurers with which it's called.
+
+Boot doesn't have customizers for:
+
+- `AsyncSupportConfigurer`
+- `ContentNegotiationConfigurer`
+- `PathMatchConfigurer`
+
+What's different about `ApiVersionConfigurer` that it needs an `ApiVersionConfigurerCustomizer` callback? Put another way, what capabilities does an `ApiVersionConfigurerCustomizer` unlock that aren't already available by defining an appropriately ordered `WebMvcConfigurer` that implements `configureApiVersioning(ApiVersionConfigurer configurer)`?","Obrigado, @spencergibb.
+
+Não estou totalmente atualizado sobre os antecedentes aqui, mas isso me parece um pouco deslocado quando se considera o contrato `WebMvcConfigurer` e os vários subconfiguradores com os quais ele é chamado.
+
+Boot não possui personalizadores para:
+
+- `AsyncSupportConfigurer`
+- `ContentNegotiationConfigurer`
+- `PathMatchConfigurer`
+
+O que há de diferente em `ApiVersionConfigurer` porque ele precisa de um retorno de chamada `ApiVersionConfigurerCustomizer`? Dito de outra forma, quais recursos um `ApiVersionConfigurerCustomizer` desbloqueia que ainda não estão disponíveis definindo um `WebMvcConfigurer` ordenado apropriadamente que implementa `configureApiVersioning (ApiVersionConfigurer configurer)`?",Negativo,Positivo,DEBATE,DEBATE,Mantido: argumentação técnica comparando customizer e WebMvcConfigurer.,False,True,False,False,False,False
+Q012,Negativo (RoBERTa),45064,"Thanks for the PR but the duplication of the constructor is not something I am keen to merge. The use of `File(""."")` is also problematic.","Obrigado pelo PR, mas a duplicação do construtor não é algo que pretendo fundir. O uso de `File(""."")` também é problemático.",Negativo,Positivo,RECUSA,RECUSA,"Mantido: recusa de integração por duplicação de construtor e uso de File(""."").",False,True,False,False,True,False
+Q013,Negativo (RoBERTa),46957,"@snicoll 
+I added a new `Mode` value but it feels little bit weird since Jedis doesn't support for static master-replica.","@snicoll 
+Eu adicionei um novo valor `Mode`, mas parece um pouco estranho, já que Jedis não suporta réplica mestre estática.",Negativo,Negativo,DEBATE,DEBATE,Mantido: ponderação técnica sobre Mode e suporte do Jedis.,False,True,False,True,True,False
+Q014,Negativo (RoBERTa),46966,"That was a bad idea, reverting",Foi uma má ideia reverter,Negativo,Negativo,DESCULPA,DESCULPA,Mantido: reconhecimento de má ideia e reversão.,False,False,False,True,False,False
+Q015,Negativo (RoBERTa),47381,"> fails now but I assume that is due to Spring Boot checking Spring Data Neo4j's version definition from a milestone branch instead of latest main.
+
+Yes. I think you should migrate to Spring Data snapshot in your PR. It's a bit odd that you migrate to the new driver whilst Spring Data Neo4J isn't upgraded. Actually, I am surprised that it even works...","> falha agora, mas presumo que isso se deva ao Spring Boot verificar a definição de versão do Spring Data Neo4j a partir de um branch de marco em vez do main mais recente.
+
+Sim. Acho que você deveria migrar para o snapshot do Spring Data em seu PR. É um pouco estranho você migrar para o novo driver enquanto o Spring Data Neo4J não é atualizado. Na verdade, estou surpreso que funcione...",Negativo,Positivo,DIAGNOSTICO,DEBATE,Ajustado: argumenta tecnicamente sobre migração para snapshot e dependência.,False,True,False,False,True,True
+Q016,Negativo (RoBERTa),48385,"Sorry @sbera13 but reviewing the PR there's not much that's left from the original contribution. The code doesn't compile, checkstyle is failing and the tests are all failing as well. Going forward, please run the build on the command line and make sure the code you've added doesn't break it.","Desculpe @ sbera13, mas revisando o PR não sobrou muito da contribuição original. O código não compila, o checkstyle está falhando e todos os testes também estão falhando. A partir de agora, execute a compilação na linha de comando e certifique-se de que o código que você adicionou não a quebra.",Negativo,Positivo,RECUSA,RECUSA,Mantido: desculpa seguida de rejeição por falhas de compilação/testes/checkstyle.,False,True,True,False,False,False
+Q017,Negativo (RoBERTa),44710,Closing due to lack of feedback.,Fechando por falta de feedback.,Negativo,Negativo,ENCERRAMENTO,ENCERRAMENTO,Mantido: encerramento por falta de retorno.,False,False,False,False,False,False
+Q018,Negativo (RoBERTa),48933,"After some experimentation with Error Prone's redundant null check I've closed https://github.com/spring-gradle-plugins/nullability-plugin/issues/30. It's too blunt an instrument and doesn't work well for libraries, resulting in many false positives for redundant checks.","Depois de algumas experiências com a verificação nula redundante do Error Prone, fechei https://github.com/spring-gradle-plugins/nullability-plugin/issues/30. É um instrumento muito contundente e não funciona bem para bibliotecas, resultando em muitos falsos positivos para verificações redundantes.",Negativo,Neutro,ENCERRAMENTO,ENCERRAMENTO,Mantido: encerramento após avaliação da ferramenta.,False,False,False,True,False,True
+Q019,Negativo (RoBERTa),49658,"@tommyk-gears thank for the PR but, unfortunately, we can't accept this PR as it [deviates from what Maven does](https://maven.apache.org/guides/mini/guide-configuring-plugins.html#Mapping_Maps) and creating our own way to bind a map is not healthy.","@tommyk-gears, obrigado pelo PR, mas, infelizmente, não podemos aceitá-lo, pois ele [difere do que o Maven faz](https://maven.apache.org/guides/mini/guide-configurando-plugins.html#Mapping_Maps) e criar nossa própria maneira de vincular um mapa não é saudável.",Negativo,Negativo,RECUSA,RECUSA,Mantido: recusa explícita por divergir do padrão do Maven.,False,False,True,True,False,True
+Q020,Negativo (RoBERTa),48649,"> What truly upsets me is that you marked my PR as Closed instead of Merged. 
+
+This has to stop now, I believe I've been more than patient with you. Whether I polish your code or not doesn't change the process, and you can see for yourself that [every single PRs](https://github.com/spring-projects/spring-boot/pulls?q=is%3Apr+is%3Aclosed) in this project are managed this way. 
+
+I don't know what badges you are talking about, and I don't care. You should complain to GitHub, not us.
+","> O que realmente me chateia é que você marcou meu PR como Fechado em vez de Mesclado. 
+
+Isso tem que parar agora, acredito que fui mais do que paciente com você. Se eu aperfeiçoar seu código ou não, isso não altera o processo, e você pode ver por si mesmo que [todos os PRs](https://github.com/spring-projects/spring-boot/pulls?q=is%3Apr+is%3Aclosed) neste projeto são gerenciados dessa maneira. 
+
+Não sei de que emblemas você está falando e não me importo. Você deveria reclamar com o GitHub, não conosco.",Negativo,Negativo,CONFLITO,CONFLITO,Mantido: queixa e exasperação interpessoal explícita sobre fechamento do PR.,False,False,True,False,True,True
+Q021,Negativo (RoBERTa),47802,"I'm increasingly not a fan of defining things as beans purely so that they can be registered with something else. With that in mind, I'd vote for methods on the builders and the use of a customizer.","Cada vez mais não sou fã de definir coisas como beans apenas para que possam ser registrados com outra coisa. Com isso em mente, votaria nos métodos dos construtores e no uso de um personalizador.",Negativo,Negativo,DEBATE,DEBATE,Mantido: argumentação sobre uso de beans vs. builders/customizer.,False,True,False,False,False,False
+Q022,Negativo (RoBERTa),45006,"Oops, sorry about that. I was confused by the references to #45000 in the commit messages.","Ops, desculpe por isso. Fiquei confuso com as referências a #45000 nas mensagens de commit.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: pedido de desculpas por confusão com referências de commit.,False,False,True,True,False,True
+Q023,Negativo (RoBERTa),47696,"> Please don't paste screenshots, they aren't very helpful. What did you do locally for the command to succeed? It can't work as `version` and `hash` aren't provided. I want to make sure I am running the same as you.
+
+@snicoll 
+Sorry for screenshots.
+In the fix branch, i used:
+```
+class SpringBoot < Formula
+  homepage 'https://spring.io/projects/spring-boot'
+  url 'https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/3.5.6/spring-boot-cli-3.5.6-bin.tar.gz'
+  version '3.5.6'
+  sha256 '3ac9314100c474ddad1c4ae04a85404383817d6f748820980e26ccbe55393bbe'
+  head 'https://github.com/spring-projects/spring-boot.git', :branch => ""main""
+  ```
+  
+  And running the command `HOMEBREW_DEVELOPER=true brew install --build-from-source spring-boot`
+  
+  what values ​​for $repo, $version and $hash did you use to make it not work?","> Por favor, não cole capturas de tela, elas não são muito úteis. O que você fez localmente para que o comando fosse bem-sucedido? Não pode funcionar porque `versão` e `hash` não são fornecidos. Quero ter certeza de que estou executando o mesmo que você.
+
+@snicoll 
+Desculpe pelas capturas de tela.
+No ramo de correção, usei:
+```
+classe SpringBoot <Fórmula
+  página inicial 'https://spring.io/projects/spring-boot'
+  url 'https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-cli/3.5.6/spring-boot-cli-3.5.6-bin.tar.gz'
+  versão '3.5.6'
+  sha256 '3ac9314100c474ddad1c4ae04a85404383817d6f748820980e26ccbe55393bbe'
+  head 'https://github.com/spring-projects/spring-boot.git', :branch => ""main""
+  ```
+  
+  E executando o comando `HOMEBREW_DEVELOPER=true brew install --build-from-source spring-boot`
+  
+  quais valores para $repo, $version e $hash você usou para fazer com que não funcionasse?",Negativo,Positivo,PROCESSUAL,PROCESSUAL,Mantido: orientação sobre não enviar capturas de tela e informar parâmetros.,False,True,True,False,True,True
+Q024,Negativo (RoBERTa),44627,"Oh... with `private static final int MAX_NESTING_DEPTH = 1000`, the tests fail on CI:  😞 
+
+```
+Expecting actual throwable to be an instance of:
+  java.lang.IllegalStateException
+but was:
+  java.lang.StackOverflowError
+	at org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+	at org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+	at org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+```	
+","Ah... com `private static final int MAX_NESTING_DEPTH = 1000`, os testes falham no CI: 😞 
+
+```
+Esperando que o lançamento real seja uma instância de:
+  java.lang.IllegalStateException
+mas foi:
+  java.lang.StackOverflowError
+	em org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+	em org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+	em org.springframework.boot.json.JsonWriter$MemberPath.toString(JsonWriter.java:816)
+```",Negativo,Negativo,DIAGNOSTICO,DIAGNOSTICO,Mantido: relato de falha em teste no CI com StackOverflowError.,False,True,False,True,False,False
+Q025,Negativo (RoBERTa),49222,"> Thanks for the PR but I don't think the added column is what we should be doing. On a regular screen, it's not obvious it's there, and having so many entries with the same value looks overwhelming to me.
+> 
+> We've discussed and wondered if we couldn't add a `groupId` to the [other page](https://docs.spring.io/spring-boot/appendix/dependency-versions/properties.html). perhaps something like:
+> 
+> ""ActiveMQ (`org.apache.activemq`)""
+> 
+> I'll flag for team attention to get feedback from the team.
+
+That makes sense. I agree that adding the groupId inline could keep the UI cleaner. Happy to update the PR once there’s team consensus.","> Obrigado pelo PR, mas não acho que a coluna adicionada seja o que deveríamos fazer. Em uma tela normal, não é óbvio que ela esteja lá, e ter tantas entradas com o mesmo valor parece complicado para mim.
+> 
+> Discutimos e nos perguntamos se não poderíamos adicionar um `groupId` à [outra página](https://docs.spring.io/spring-boot/appendix/dependency-versions/properties.html). talvez algo como:
+> 
+> ""ActiveMQ (`org.apache.activemq`)""
+> 
+> Chamarei a atenção da equipe para obter feedback da equipe.
+
+Isso faz sentido. Concordo que adicionar o groupId inline pode manter a interface do usuário mais limpa. Fico feliz em atualizar o PR assim que houver consenso da equipe.",Negativo,Positivo,DEBATE,DEBATE,Mantido: discussão de alternativa de UI/documentação e alinhamento com equipe.,True,True,False,True,True,True
+Q026,Negativo (RoBERTa),44935,"Sorry, but someone is already assigned to the issue. ","Desculpe, mas alguém já está designado para o problema.",Negativo,Neutro,PROCESSUAL,PROCESSUAL,Mantido: informa regra/situação de atribuição da issue.,False,False,True,False,False,True
+Q027,Negativo (RoBERTa),44811,Woops sorry about that. Did not see the target branch I made this PR for.,"Opa, desculpe por isso. Não vi o ramo alvo para o qual fiz este PR.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por não notar a branch de destino.,False,False,True,False,False,False
+Q028,Negativo (RoBERTa),48794,"Thanks for the proposal. Unfortunately, this isn't the right fix as it doesn't consider [this comment](https://github.com/spring-projects/spring-boot/issues/34834#issuecomment-1580950915):
+
+> This is deceptively complicated as `EndpointRequest.toLinks()` needs to return different matchers depending on whether or not actuator is running on a separate port.","Obrigado pela proposta. Infelizmente, esta não é a solução correta, pois não considera [este comentário](https://github.com/spring-projects/spring-boot/issues/34834#issuecomment-1580950915):
+
+> Isso é extremamente complicado, pois `EndpointRequest.toLinks()` precisa retornar diferentes matchers dependendo se o atuador está ou não sendo executado em uma porta separada.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da correção proposta por não contemplar restrição do endpoint.,True,True,True,True,True,True
+Q029,Negativo (RoBERTa),47733,"Unfortunately, I'm not sure that this is a good idea. We use tabs in the Gradle plugin's documentation and provide separate examples for the two DSLs. If we take the approach here, we'll still be left with examples in the ""main"" documentation that aren't consistent with those in the Gradle plugin's documentation. We may also have some places where the syntax has to be different and we need to use tabs. Rather than working on this, I think time would be better spent on https://github.com/spring-projects/spring-boot/issues/40070 and then using tabs throughout. Thanks anyway for the PR.","Infelizmente, não tenho certeza se isso é uma boa ideia. Usamos guias na documentação do plugin Gradle e fornecemos exemplos separados para as duas DSLs. Se adotarmos a abordagem aqui, ainda teremos exemplos na documentação ""principal"" que não são consistentes com aqueles na documentação do plugin Gradle. Também podemos ter alguns lugares onde a sintaxe precisa ser diferente e precisamos usar tabulações. Em vez de trabalhar nisso, acho que seria melhor gastar tempo em https://github.com/spring-projects/spring-boot/issues/40070 e depois usar as guias. De qualquer forma, obrigado pelo PR.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da abordagem e indicação de alternativa/issue.,True,False,True,True,False,True
+Q030,Negativo (RoBERTa),46253,"@wilkinsona, i did some rudimentary performance tests and the gain is marginal (few micro-seconds).
+Maybe not worth it.","@wilkinsona, fiz alguns testes rudimentares de desempenho e o ganho é marginal (alguns microssegundos).
+Talvez não valha a pena.",Negativo,Positivo,ENCERRAMENTO,DEBATE,Ajustado: avalia ganho marginal em testes de desempenho e utilidade da mudança.,False,False,False,True,False,False
+Q031,Negativo (RoBERTa),44638,"Hm. OK. My bad.
+So, you have to cast it into expectations of that method.
+However, let's see now how those generics on your container factory bean are useful afterwards?
+Cannot it just be `<Object, Object>` as well?","Hum. OK. Meu erro.
+Então, você tem que considerar as expectativas desse método.
+No entanto, vamos ver agora como esses genéricos em seu bean de fábrica de contêineres serão úteis depois?
+Não pode ser apenas `<Object, Object>` também?",Negativo,Positivo,DEBATE,DEBATE,Mantido: desculpa pontual seguida de questionamento técnico sobre genéricos.,False,True,False,False,True,False
+Q032,Negativo (RoBERTa),48302,"> If you look at my specific changes in this class, you notice that I need to configure … to make the template ""do the right thing""
+
+I did not expect that and I think you've found a bug. It's necessary because EndpointJsonMapperWebMvcConfigurer is configuring the `JacksonJsonHttpMessageConverter` to use the Actuator-specific JsonMapper for types that implement `OperationResponseBody`. It's doing that assuming that the `JacksonJsonHttpMessageConverter` is server-side only but in fact it's shared with the client-side too. I wonder if we should define the message converter beans as prototypes so there's better separation between client and server.","> Se você olhar minhas mudanças específicas nesta classe, você percebe que preciso configurar… para fazer o template “fazer a coisa certa”
+
+Eu não esperava isso e acho que você encontrou um bug. É necessário porque EndpointJsonMapperWebMvcConfigurer está configurando o `JacksonJsonHttpMessageConverter` para usar o JsonMapper específico do atuador para tipos que implementam `OperationResponseBody`. Isso é feito assumindo que `JacksonJsonHttpMessageConverter` seja apenas do lado do servidor, mas na verdade também é compartilhado com o lado do cliente. Gostaria de saber se deveríamos definir os beans conversores de mensagens como protótipos para que haja uma melhor separação entre cliente e servidor.",Negativo,Positivo,DEBATE,DEBATE,Mantido: análise técnica de conflito entre cliente/servidor e proposta de protótipo.,False,True,False,True,True,True
+Q033,Negativo (RoBERTa),47172,"Oh, that nice. That value seems wrong though, given that the java doc says 10s ?","Ah, que legal. Esse valor parece errado, visto que o documento java diz 10s ?",Negativo,Positivo,DEBATE,DEBATE,Mantido: questionamento técnico confrontando valor com Javadoc.,False,False,False,True,False,False
+Q034,Negativo (RoBERTa),45173,Sorry but this looks invalid as this PR changes many files unrelated to the readme and is so large it is challenging to check out.,"Desculpe, mas isso parece inválido, pois este PR altera muitos arquivos não relacionados ao leia-me e é tão grande que é difícil verificar.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa/invalidação do PR por escopo excessivo e arquivos não relacionados.,False,False,True,False,False,False
+Q035,Negativo (RoBERTa),48649,"How dare you?!  @snicoll 
+
+You used my code fix — changing byte[0] to byte[1] — then closed my PR and committed the code under your own name. You deprived me of the GitHub contributor credit that I deserve!
+
+People like you are a total disgrace to the open-source community!
+
+If you doubted the validity of my code, then why on earth did you merge the fix?!
+
+You’re nothing but a hypocrite, a two-faced liar, and a despicable scoundrel!","Como você ousa?!  @snicoll 
+
+Você usou minha correção de código - alterando byte[0] para byte[1] - então fechou meu PR e enviou o código em seu próprio nome. Você me privou do crédito de contribuidor do GitHub que eu mereço!
+
+Pessoas como você são uma vergonha total para a comunidade de código aberto!
+
+Se você duvidou da validade do meu código, então por que diabos você mesclou a correção?!
+
+Você não passa de um hipócrita, um mentiroso de duas caras e um canalha desprezível!",Negativo,Negativo,CONFLITO,CONFLITO,Mantido: ataque pessoal e acusação direta de apropriação de código/crédito.,False,False,True,True,False,False
+Q036,Negativo (RoBERTa),47372,im sorry.,desculpe.,Negativo,Negativo,DESCULPA,DESCULPA,Mantido: pedido simples de desculpas.,False,False,True,False,False,False
+Q037,Negativo (RoBERTa),48967,Build got failed due to formatting issues. I have formatted the required files. ,A compilação falhou devido a problemas de formatação. Formatei os arquivos necessários.,Negativo,Negativo,DIAGNOSTICO,DIAGNOSTICO,Mantido: relato de falha de build por formatação e correção aplicada.,False,True,False,False,True,False
+Q038,Negativo (RoBERTa),45007,"Sorry, my mistake. There's no `setServletRegistrationBeans` on `ServletRegistrationBean`, it's only on `FilterRegistrationBean`.","Desculpe, meu erro. Não há `setServletRegistrationBeans` em `ServletRegistrationBean`, existe apenas em `FilterRegistrationBean`.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: reconhecimento de engano sobre método em ServletRegistrationBean.,False,True,True,False,False,False
+Q039,Negativo (RoBERTa),48879,"@wilkinsona Sorry for not clarifying this upfront. If I missed anything else, please let me know.
+
+## Why `spring.mongodb` instead of `spring.data.mongodb`?
+
+I noticed that the configuration previously under `spring.data.mongodb` was split into `spring.data.mongodb` and `spring.mongodb` in Spring Boot 4.0. So I considered which location would be more appropriate for these new properties. Since this issue was created before Spring Boot 4.0, it refers to `spring.data.mongodb`. However, I determined that these settings are for the MongoDB driver, not Spring Data, so I placed them under `spring.mongodb`.
+Additionally, the existing property for configuring read/write consistency is `spring.mongodb.uri`, so it made sense to keep these properties in the same module.
+
+## Why were sub-properties added to `write-concern`?
+
+You suggested using class constants for write concern configuration. However, this approach cannot configure `journal` and `wtimeout` for write concern. I believe these are important settings for MongoDB users. If these settings are not implemented as properties, users would have to use the URI or customize Java configuration to set `journal` and `wtimeout`, even though a `write-concern` property exists. This would reintroduce the exact problem that this issue aims to solve. Therefore, I included all necessary sub-properties (`w`, `journal`, `w-timeout`) to enable complete configuration of read/write consistency.
+
+## Why was `name` changed to `mode` for read preference?
+
+The MongoDB official documentation uses the term ""mode"". I thought using the same terminology as the official documentation would be more intuitive for users.","@wilkinsona Desculpe por não esclarecer isso antecipadamente. Se eu perdi mais alguma coisa, por favor me avise.
+
+## Por que `spring.mongodb` em vez de `spring.data.mongodb`?
+
+Percebi que a configuração anterior em `spring.data.mongodb` foi dividida em `spring.data.mongodb` e `spring.mongodb` no Spring Boot 4.0. Então considerei qual local seria mais apropriado para essas novas propriedades. Como esse problema foi criado antes do Spring Boot 4.0, ele se refere a `spring.data.mongodb`. No entanto, determinei que essas configurações são para o driver MongoDB, não para Spring Data, então as coloquei em `spring.mongodb`.
+Além disso, a propriedade existente para configurar a consistência de leitura/gravação é `spring.mongodb.uri`, então fazia sentido manter essas propriedades no mesmo módulo.
+
+## Por que subpropriedades foram adicionadas a `write-concern`?
+
+Você sugeriu usar constantes de classe para configuração de preocupação de gravação. No entanto, esta abordagem não pode configurar `journal` e `wtimeout` para questões de gravação. Acredito que essas sejam configurações importantes para usuários do MongoDB. Se essas configurações não forem implementadas como propriedades, os usuários terão que usar o URI ou personalizar a configuração Java para definir `journal` e `wtimeout`, mesmo que exista uma propriedade `write-concern`. Isso reintroduziria exatamente o problema que esta questão pretende resolver. Portanto, incluí todas as subpropriedades necessárias (`w`, `journal`, `w-timeout`) para permitir a configuração completa da consistência de leitura/gravação.
+
+## Por que `name` foi alterado para `mode` para preferência de leitura?
+
+A documentação oficial do MongoDB usa o termo “modo”. Achei que usar a mesma terminologia da documentação oficial seria mais intuitivo para os usuários.",Negativo,Positivo,DEBATE,DEBATE,Mantido: desculpa inicial seguida de justificativa técnica de propriedades/módulo.,True,True,True,False,True,True
+Q040,Negativo (RoBERTa),46879,"Thanks for the PR, but this isn't the right fix. The bug is related to the system environment property source and the `SpringApplication`'s environment prefix that's applied to that property source by `SystemEnvironmentPropertySourceEnvironmentPostProcessor`.","Obrigado pelo PR, mas esta não é a solução certa. O bug está relacionado à fonte da propriedade do ambiente do sistema e ao prefixo do ambiente `SpringApplication` que é aplicado a essa fonte de propriedade por `SystemEnvironmentPropertySourceEnvironmentPostProcessor`.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da solução por não atacar a raiz no ambiente/propriedade.,True,True,False,False,True,False
+Q041,Negativo (RoBERTa),44652,"As this discussion has shown, the ""auto-start"" feature is a bit of a mess at the moment. I've opened https://github.com/spring-projects/spring-boot/issues/44656 to review things. Until that's been done, I don't think we should expose `isAutoStart()` as public API as it may be heading in the wrong direction and making things worse.
+
+I'd really like to fully explore the approach of removing the server's connector(s). As far as I know, that should get things into the state that you want and it can already be achieved with the existing public API. @Dogacel said above that it didn't work and Jetty still listened on a random port. I'd like to see an example of that so that we can figure out what's going on. We can then take things from there and see what needs to be done to support Armeria's needs.","Como esta discussão mostrou, o recurso de “inicialização automática” está um pouco confuso no momento. Abri https://github.com/spring-projects/spring-boot/issues/44656 para revisar as coisas. Até que isso seja feito, não acho que devemos expor `isAutoStart()` como API pública, pois pode estar indo na direção errada e piorando as coisas.
+
+Eu realmente gostaria de explorar completamente a abordagem de remoção do(s) conector(es) do servidor. Pelo que eu sei, isso deve levar as coisas ao estado desejado e isso já pode ser alcançado com a API pública existente. @Dogacel disse acima que não funcionou e Jetty ainda escutava em uma porta aleatória. Eu gostaria de ver um exemplo disso para que possamos descobrir o que está acontecendo. Poderemos então partir daí e ver o que precisa ser feito para apoiar as necessidades da Arméria.",Negativo,Negativo,DEBATE,DEBATE,"Mantido: debate técnico sobre auto-start, conectores e reprodução do cenário.",True,True,False,True,True,True
+Q042,Negativo (RoBERTa),48164,"Right now, whenever I switch branches, I get an issue in IntelliJ IDEA saying that it cannot load the project, which is a bit annoying. (until I switch the Java version). 
+
+From my perspective, the idea behind the issue was to make it clearer why the compilation failed, not to force Java 24 to be required to load a Gradle project.
+
+
+Also, I don't need Java 24 to run **buildSrc** tests, but with the new changes, I have to switch the Java version.
+
+
+","No momento, sempre que troco de branch, recebo um problema no IntelliJ IDEA dizendo que ele não consegue carregar o projeto, o que é um pouco chato. (até eu mudar a versão Java). 
+
+Da minha perspectiva, a ideia por trás do problema era deixar mais claro por que a compilação falhou, e não forçar o Java 24 a ser necessário para carregar um projeto Gradle.
+
+
+Além disso, não preciso do Java 24 para executar testes **buildSrc**, mas com as novas mudanças, tenho que mudar a versão do Java.",Negativo,Negativo,DIAGNOSTICO,DIAGNOSTICO,Mantido: relato de problema no carregamento do projeto na IDE com versão de Java.,False,True,False,False,False,False
+Q043,Negativo (RoBERTa),49210,@itsmevichu I don't see the tests in the PR. Have I missed something?,@itsmevichu Não vejo os testes no PR. Eu perdi alguma coisa?,Negativo,Negativo,PROCESSUAL,PROCESSUAL,Mantido: verificação de presença de testes no PR.,False,False,False,False,True,False
+Q044,Negativo (RoBERTa),45355,"> How should Spring Boot surface the information about the certs in the keystore and certs in the truststore
+
+Based on this, please allow me to assume that we agree that all certificates in use should be managed, regardless of whether they are stored in keyStore or trustStore.
+Unfortunately, I don't have a completely certain answer to this either. The current implementation of the ssl endpoint seems a bit strange to me personally, even though it is a usable state.
+I would prefer it to be a structure similar to the one below:
+```json
+{
+    ""properties"":
+        {
+            ""groupId"":""com.example"",
+            ""artifactId"":""example-app"",
+            ""version"":""1.0.0"",
+            ""packaging"":""jar"",
+            ""name"":""Example App""
+            ... // Additional properties can be added here by the user config in yaml
+        }
+    ,
+    ""certificates"": [
+        {
+            ""bundleName"": ""test"",
+            ""aliasName"": ""test"",
+            ""keyStorePath"": ""/test/keystore.jks"",
+            ""keyStoreType"": ""JKS"",
+            ""subject"": ""CN=test"",
+            ""serialNumber"": ""5c38ee74ff7403e97198d71770a90196b477736a"",
+            ""issuer"": ""CN=test"",
+            ""validityStatus"": ""VALID"",
+            ""version"": ""V3"",
+            ""validityStarts"": ""2025-05-09T09:54:09Z"",
+            ""validityEnds"": ""2026-05-09T09:54:09Z"",
+            ""signatureAlgorithmName"": ""SHA256withRSA"",
+            ""certificateChain"": [
+                {
+                    ""subject"": ""CN=test"",
+                    ""serialNumber"": ""5c38ee74ff7403e97198d71770a90196b477736a"",
+                    ""issuer"": ""CN=test"",
+                    ""validityStatus"": ""VALID"",
+                    ""version"": ""V3"",
+                    ""validityStarts"": ""2025-05-09T09:54:09Z"",
+                    ""validityEnds"": ""2026-05-09T09:54:09Z"",
+                    ""signatureAlgorithmName"": ""SHA256withRSA""
+                }
+            ]
+        }
+    ]
+}
+
+```
+properties is a map that allows users to add more properties through yaml configuration.
+validityStarts is calculated based on health.ssl.certificate-validity-warning-threshold。
+I think bundleName, aliasName, keyStorePath, and serialNumber are enough to locate the certificate.
+","> Como o Spring Boot deve revelar as informações sobre os certificados no keystore e os certificados no armazenamento confiável
+
+Com base nisso, permita-me presumir que concordamos que todos os certificados em uso devem ser gerenciados, independentemente de estarem armazenados no keyStore ou no trustStore.
+Infelizmente, também não tenho uma resposta completamente certa para isso. A implementação atual do endpoint SSL parece um pouco estranha para mim pessoalmente, embora seja um estado utilizável.
+Eu preferiria que fosse uma estrutura semelhante à abaixo:
+```json
+{
+    ""propriedades"":
+        {
+            ""groupId"":""com.example"",
+            ""artifactId"":""app de exemplo"",
+            ""versão"":""1.0.0"",
+            ""embalagem"":""jarra"",
+            ""nome"":""Exemplo de aplicativo""
+            ... // Propriedades adicionais podem ser adicionadas aqui pela configuração do usuário em yaml
+        }
+    ,
+    ""certificados"": [
+        {
+            ""bundleName"": ""teste"",
+            ""aliasName"": ""teste"",
+            ""keyStorePath"": ""/test/keystore.jks"",
+            ""keyStoreType"": ""JKS"",
+            ""assunto"": ""CN=teste"",
+            ""serialNumber"": ""5c38ee74ff7403e97198d71770a90196b477736a"",
+            ""emissor"": ""CN=teste"",
+            ""validityStatus"": ""VÁLIDO"",
+            ""versão"": ""V3"",
+            ""validityStarts"": ""2025-05-09T09:54:09Z"",
+            ""validityEnds"": ""2026-05-09T09:54:09Z"",
+            ""signatureAlgorithmName"": ""SHA256withRSA"",
+            ""certificadoChain"": [
+                {
+                    ""assunto"": ""CN=teste"",
+                    ""serialNumber"": ""5c38ee74ff7403e97198d71770a90196b477736a"",
+                    ""emissor"": ""CN=teste"",
+                    ""validityStatus"": ""VÁLIDO"",
+                    ""versão"": ""V3"",
+                    ""validityStarts"": ""2025-05-09T09:54:09Z"",
+                    ""validityEnds"": ""2026-05-09T09:54:09Z"",
+                    ""signatureAlgorithmName"": ""SHA256withRSA""
+                }
+            ]
+        }
+    ]
+}
+
+```
+propriedades é um mapa que permite aos usuários adicionar mais propriedades por meio da configuração yaml.
+validezStarts é calculado com base em health.ssl.certificate-validity-warning-threshold。
+Acho que bundleName, aliasName, keyStorePath e serialNumber são suficientes para localizar o certificado.",Negativo,Positivo,DEBATE,DEBATE,Mantido: discussão técnica sobre estrutura do endpoint SSL e certificados.,False,True,True,True,True,True
+Q045,Negativo (RoBERTa),45355,"The AWS use-case is unfortunate. 😞 I still think truststore entries should be separated from the keystore certs since they have fundamentally different purpose and mixing them could make things worse during troubleshooting.
+
+>I think we are starting to turn the topic into ""How does Spring Boot define a pattern to manage the certificates in use?"".
+
+I think the topic should be rather ""How should Spring Boot surface the information about the certs in the keystore and certs in the truststore"". You keep lumping these two together but they are very different.
+
+>First, using javax.net.ssl.trustStore to load certificates instead of ssl.bundle cannot be monitored in the Spring Boot ssl endpoint.
+
+You are keep saying this but I still fail to see why. Please explain.
+Also, it's might not be ""instead"", both might be needed.
+
+","O caso de uso da AWS é lamentável. 😞 Ainda acho que as entradas do truststore devem ser separadas dos certificados do keystore, pois elas têm finalidades fundamentalmente diferentes e misturá-las pode piorar as coisas durante a solução de problemas.
+
+>Acho que estamos começando a transformar o tópico em ""Como o Spring Boot define um padrão para gerenciar os certificados em uso?"".
+
+Acho que o tópico deveria ser ""Como o Spring Boot deve revelar as informações sobre os certificados no keystore e os certificados no armazenamento confiável"". Você continua juntando esses dois, mas eles são muito diferentes.
+
+>Primeiro, usar javax.net.ssl.trustStore para carregar certificados em vez de ssl.bundle não pode ser monitorado no endpoint SSL do Spring Boot.
+
+Você continua dizendo isso, mas ainda não consigo entender o porquê. Por favor, explique.
+Além disso, pode não ser ""em vez disso"", ambos podem ser necessários.",Negativo,Negativo,DEBATE,DEBATE,Mantido: argumentação técnica sobre separação entre truststore e keystore.,False,True,False,True,True,True
+Q046,Negativo (RoBERTa),47626,"@snicoll, sorry to ping you directly. Just came across this during my testing and thought it might be useful to submit a PR.","@snicoll, desculpe enviar um ping diretamente para você. Acabei de descobrir isso durante meus testes e pensei que seria útil enviar um PR.",Negativo,Positivo,INFORMATIVO,DESCULPA,Ajustado: ato principal de pedir desculpas por menção/ping direto.,False,False,True,False,False,False
+Q047,Negativo (RoBERTa),48649,"> Thanks for asking. No, this was not AI-generated bug hunting. I encountered this ArrayIndexOutOfBoundsException in our production environment when using the InspectedContent.of(IOConsumer) API.
+
+OK, cool. Sorry for asking this way but we're getting more and more AI-generated content that we have to triage and with our limited time it has an impact on what we can do.","> Obrigado por perguntar. Não, esta não foi uma caça a bugs gerada por IA. Encontrei esta ArrayIndexOutOfBoundsException em nosso ambiente de produção ao usar a API InspectedContent.of(IOConsumer).
+
+OK, legal. Desculpe por perguntar desta forma, mas estamos recebendo cada vez mais conteúdo gerado por IA que precisamos fazer triagem e, com nosso tempo limitado, isso tem impacto no que podemos fazer.",Negativo,Neutro,INFORMATIVO,INFORMATIVO,Mantido: esclarecimento sobre origem não gerada por IA e contexto de triagem.,False,True,True,False,True,True
+Q048,Negativo (RoBERTa),46846,"@snicoll 
+I am totally forgot to update `DEFAULT_CHARSET = Charset.defaultCharset().name();` to UTF-8! Could you please update to `UTF-8`?
+","@snicoll 
+Esqueci totalmente de atualizar `DEFAULT_CHARSET = Charset.defaultCharset().name();` para UTF-8! Você poderia atualizar para `UTF-8`?",Negativo,Positivo,DESCULPA,PROCESSUAL,Ajustado: função principal é solicitar atualização para UTF-8.,False,True,False,True,False,False
+Q049,Negativo (RoBERTa),47676,"Hello,
+I thought that maybe you would want to include this in the 3.4.11 because commons lang3 has a cve in 3.17.0, that's why I have opened this MR for the 3.4.x
+
+https://mvnrepository.com/artifact/org.apache.commons/commons-lang3/3.17.0
+https://www.cve.org/CVERecord?id=CVE-2025-48924
+
+sorry for the inconvenience.
+","Olá,
+Eu pensei que talvez você quisesse incluir isso no 3.4.11 porque o commons lang3 tem um cve no 3.17.0, é por isso que abri este MR para o 3.4.x
+
+https://mvnrepository.com/artifact/org.apache.commons/commons-lang3/3.17.0
+https://www.cve.org/CVERecord?id=CVE-2025-48924
+
+desculpe pelo inconveniente.",Negativo,Negativo,INFORMATIVO,INFORMATIVO,Mantido: informa abertura de MR por CVE em dependência.,False,False,True,False,False,True
+Q050,Negativo (RoBERTa),49054,"> @linkian209 we need you to sign-off your commit as the DCO check fails at the moment. Can you please do that?
+
+Sorry about that! Done. ","> @linkian209 precisamos que você assine seu commit, pois a verificação do DCO falha no momento. Você pode fazer isso, por favor?
+
+Desculpe por isso! Feito.",Negativo,Positivo,DESCULPA,DESCULPA,Mantido: desculpa por pendência de assinatura DCO e confirmação de ajuste.,False,True,True,True,True,True
+Q051,Negativo (RoBERTa),48221,"Your proposed fix would result in `JacksonJsonHttpMessageConverter` being registered as a custom converter. For JSON, it would then be used ahead of `ProtobufHttpMessageConverter` as custom converters take priority. That would be a breaking change for anyone who wants the Protobuf converter to be used and has `com.google.protobuf.util.JsonFormat` on the classpath for that very reason.
+
+I think there's room for improvement here, but I don't think this is the right approach. Please open an issue with as much detail as possible about the problem that you're facing (a small sample the reproduces it would be ideal) and we can take a further look.","Sua correção proposta resultaria no registro de `JacksonJsonHttpMessageConverter` como um conversor personalizado. Para JSON, ele seria usado antes de `ProtobufHttpMessageConverter`, pois os conversores personalizados têm prioridade. Isso seria uma mudança significativa para quem deseja que o conversor Protobuf seja usado e tenha `com.google.protobuf.util.JsonFormat` no caminho de classe por esse motivo.
+
+Acho que há espaço para melhorias aqui, mas não acho que essa seja a abordagem correta. Abra um issue com o máximo de detalhes possível sobre o problema que você está enfrentando (uma pequena amostra para reproduzi-lo seria o ideal) e podemos dar uma olhada mais detalhada.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da abordagem por risco de breaking change e pede issue.,True,True,False,True,False,False
+Q052,Negativo (RoBERTa),48648,"Closing this PR. After investigation, I realized that `.equals(null)` is intentional here - Spring's `NullBean` class overrides `equals()` to return `true` when compared with `null`, which is how null beans are detected. My change to `== null` broke this behavior. Sorry for the noise!","Fechando este PR. Após investigação, percebi que `.equals(null)` é intencional aqui - a classe `NullBean` do Spring substitui `equals()` para retornar `true` quando comparado com `null`, que é como os beans nulos são detectados. Minha mudança para `== null` quebrou esse comportamento. Desculpe pelo barulho!",Negativo,Negativo,ENCERRAMENTO,ENCERRAMENTO,Mantido: encerramento do PR pelo próprio autor após identificar NullBean.,False,True,True,True,False,False
+Q053,Negativo (RoBERTa),44677,"Thanks, sorry for inconvenience :( ","Obrigado, desculpe pelo transtorno :(",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: pedido de desculpas pelo transtorno.,False,False,True,False,False,False
+Q054,Negativo (RoBERTa),48319,"Thanks for identifying the problem and proposing a fix. Unfortunately, I don't think this is quite right.
+
+The currently proposed change will leave open indefinitely a meter registry that belongs to a child context. Instead, I think the closer should only close the beans from the current context and should only react to a close event that comes from that context. The beans can be retrieved using `context.getBeansOfType(MeterRegistry.class).values()`. Would you like to update your PR to this effect? If you'd prefer, feel free to open an issue instead and we can take things from here.","Obrigado por identificar o problema e propor uma solução. Infelizmente, não acho que isso esteja certo.
+
+A alteração atualmente proposta deixará aberto indefinidamente um registro de medidor que pertence a um contexto filho. Em vez disso, acho que o fechamento deve apenas fechar os beans do contexto atual e reagir apenas a um evento de fechamento proveniente desse contexto. Os beans podem ser recuperados usando `context.getBeansOfType(MeterRegistry.class).values()`. Você gostaria de atualizar seu PR para esse efeito? Se preferir, sinta-se à vontade para abrir um problema e podemos continuar a partir daqui.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da mudança atual por ciclo de vida de contexto e sugere ajuste/issue.,False,True,True,True,False,False
+Q055,Negativo (RoBERTa),45710,"Thanks for the proposal, but this isn't something that we want to add to Spring Boot at this time. That may change in the future, but it's something that we'd want to do based on user and customer demand and implement consistently across the entire portfolio of Spring projects.
+
+Beyond that, I also have some concerns about the content of the generated CBOM.
+
+From a consumer's perspective, the fully-qualified names of the source files are an implementation detail and we would not expect them to be included in a published artifact. For example, rather than `spring-boot-project/spring-boot-tools/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/type/VolumeName.java` we would expect `org.springframework.boot.buildpack.platform.docker.type.VolumeName.class` to be used.
+
+There are also some entries for files that are an implementation detail of the build and the code isn't published anywhere. `buildSrc/src/main/java/org/springframework/boot/build/cli/HomebrewFormula.java` is an example of this. Perhaps this could be addressed by some filtering support in the action?
+
+Lastly, there are some entries that aren't really related to cryptography and are probably not relevant to a consumer in terms of security. The use of `MessageDigest` with `SHA-1` in `ApplicationTemp` is an example of this where the hash is a convenient means of creating a temporary directory name. This too could possibly be addressed by some filtering support in the action.","Obrigado pela proposta, mas isso não é algo que queremos adicionar ao Spring Boot neste momento. Isso pode mudar no futuro, mas é algo que gostaríamos de fazer com base na demanda dos usuários e clientes e implementar de forma consistente em todo o portfólio de projetos Spring.
+
+Além disso, também tenho algumas preocupações sobre o conteúdo do CBOM gerado.
+
+Do ponto de vista do consumidor, os nomes totalmente qualificados dos arquivos de origem são um detalhe de implementação e não esperaríamos que fossem incluídos em um artefato publicado. Por exemplo, em vez de `spring-boot-project/spring-boot-tools/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/type/VolumeName.java`, esperaríamos que `org.springframework.boot.buildpack.platform.docker.type.VolumeName.class` fosse usado.
+
+Existem também algumas entradas para arquivos que são detalhes de implementação da construção e o código não é publicado em lugar nenhum. `buildSrc/src/main/java/org/springframework/boot/build/cli/HomebrewFormula.java` é um exemplo disso. Talvez isto possa ser resolvido através de algum apoio de filtragem na ação?
+
+Por último, existem algumas entradas que não estão realmente relacionadas à criptografia e provavelmente não são relevantes para o consumidor em termos de segurança. O uso de `MessageDigest` com `SHA-1` em `ApplicationTemp` é um exemplo disso, onde o hash é um meio conveniente de criar um nome de diretório temporário. Isto também poderia ser resolvido através de algum suporte de filtragem na ação.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa adição no momento e aponta restrições técnicas no conteúdo CBOM.,True,True,False,True,True,False
+Q056,Negativo (RoBERTa),48694,@Pankraz76 I am not sure I am following what you're doing. We've already mentioned several times we were not interested by such a change at this time. Very recently in #48669.,@Pankraz76 Não tenho certeza se estou acompanhando o que você está fazendo. Já mencionamos diversas vezes que não estávamos interessados ​​em tal mudança neste momento. Muito recentemente em #48669.,Negativo,Negativo,CONFLITO,RECUSA,Ajustado: reitera recusa/falta de interesse já registrada em PR anterior.,False,False,True,False,False,True
+Q057,Negativo (RoBERTa),48347,This would be a breaking change since `MustacheResourceTemplateLoader.setCharset(String)` is public API. I think we could add an overloaded method at some point and possibly also deprecate `org.springframework.boot.mustache.autoconfigure.MustacheProperties.getCharsetName()`.,"Esta seria uma mudança significativa, já que `MustacheResourceTemplateLoader.setCharset(String)` é uma API pública. Acho que poderíamos adicionar um método sobrecarregado em algum momento e possivelmente também descontinuar `org.springframework.boot.mustache.autoconfigure.MustacheProperties.getCharsetName()`.",Negativo,Neutro,DEBATE,DEBATE,"Mantido: argumentação técnica sobre breaking change, sobrecarga e depreciação.",True,True,False,False,False,False
+Q058,Negativo (RoBERTa),49222,"Thanks for the PR but I don't think the added column is what we should be doing. On a regular screen, it's not obvious it's there, and having so many entries with the same value looks overwhelming to me.
+
+We've discussed and wondered if we couldn't add a `groupId` to the [other page](https://docs.spring.io/spring-boot/appendix/dependency-versions/properties.html). perhaps something like:
+
+""ActiveMQ (`org.apache.activemq`)""
+
+I'll flag for team attention to get feedback from the team.","Obrigado pelo PR, mas não acho que a coluna adicionada seja o que deveríamos fazer. Em uma tela normal, não é óbvio que ela esteja lá, e ter tantas entradas com o mesmo valor parece complicado para mim.
+
+Discutimos e nos perguntamos se não poderíamos adicionar um `groupId` à [outra página](https://docs.spring.io/spring-boot/appendix/dependency-versions/properties.html). talvez algo como:
+
+""ActiveMQ (`org.apache.activemq`)""
+
+Chamarei a atenção da equipe para obter feedback da equipe.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa da coluna adicionada e propõe alternativa em outra página/equipe.,True,True,False,True,True,True
+Q059,Negativo (RoBERTa),48649,"@snicoll You barely polished my code at all — the only change you made was altering the test case from 1 byte to 3 bytes. I didn’t see any substantial polishing on your part in this case.
+
+What truly upsets me is that you marked my PR as Closed instead of Merged. The commit is indeed preserved in the Git history, but since the GitHub UI labels the PR as ""closed"" rather than ""merged"", it makes it seem like my contribution wasn’t properly acknowledged. What’s more, I didn’t get the corresponding contributor badge on my GitHub profile.
+
+As you can see, the contributions I made to Redisson were marked as Merged, which is why they show up as badges on my profile.
+
+Let’s just leave it at that for now. I’m still happy to keep contributing to Spring Boot in the future — after all, it’s a framework I use every single day as a Java developer.","@snicoll Você quase não aprimorou meu código - a única alteração que você fez foi alterar o caso de teste de 1 byte para 3 bytes. Não vi nenhum polimento substancial de sua parte neste caso.
+
+O que realmente me chateia é que você marcou meu PR como Fechado em vez de Mesclado. O commit é de fato preservado no histórico do Git, mas como a UI do GitHub rotula o PR como ""fechado"" em vez de ""mesclado"", parece que minha contribuição não foi devidamente reconhecida. Além do mais, não recebi o selo de contribuidor correspondente em meu perfil do GitHub.
+
+Como você pode ver, as contribuições que fiz ao Redisson foram marcadas como Mescladas, por isso aparecem como emblemas no meu perfil.
+
+Vamos deixar assim por enquanto. Ainda estou feliz em continuar contribuindo com o Spring Boot no futuro — afinal, é um framework que uso todos os dias como desenvolvedor Java.",Negativo,Positivo,CONFLITO,CONFLITO,Mantido: insatisfação pessoal explícita quanto ao status Closed vs. Merged e badge.,False,False,True,False,True,False
+Q060,Negativo (RoBERTa),47387,"Sorry for pinging you directly @philwebb but is this something that could still be considered for 4.0? I'm asking because new major release seems like the time to make such a change, regardless of when improved LiveReload support will land. If you're fine with applying this change later in the 4.x lifecycle disregard this.","Desculpe por enviar um ping diretamente para você @philwebb, mas isso ainda pode ser considerado para 4.0? Estou perguntando porque o novo lançamento principal parece ser o momento de fazer tal mudança, independentemente de quando o suporte aprimorado ao LiveReload chegará. Se você concordar em aplicar essa alteração posteriormente no ciclo de vida 4.x, desconsidere isso.",Negativo,Positivo,INFORMATIVO,INFORMATIVO,Mantido: consulta sobre viabilidade de inclusão em versão futura.,False,False,True,False,False,False
+Q061,Negativo (RoBERTa),48993,"Thanks for the proposal, but this isn't the right approach. The `spring-boot-webmvc-test` module shouldn't know about security as the dependency is in the opposite direction. That's why `spring-boot-security-test` as an includes file to contribute things to `@WebMvcTest`.","Obrigado pela proposta, mas esta não é a abordagem correta. O módulo `spring-boot-webmvc-test` não deve saber sobre segurança, pois a dependência está na direção oposta. É por isso que `spring-boot-security-test` como um arquivo inclui para contribuir com coisas para `@WebMvcTest`.",Negativo,Negativo,RECUSA,RECUSA,Mantido: recusa da abordagem por inversão de dependência entre módulos.,True,True,False,False,True,False
+Q062,Negativo (RoBERTa),44799,"Very silly question @wilkinsona is this PR merged via a separate commit or rejected?
+
+https://github.com/spring-projects/spring-boot/commit/4ff00612b143a8026e4df5897cd49216ed9d0779 seems like an identical commit
+","Pergunta muito boba @wilkinsona este PR foi mesclado por meio de um commit separado ou rejeitado?
+
+https://github.com/spring-projects/spring-boot/commit/4ff00612b143a8026e4df5897cd49216ed9d0779 parece um commit idêntico",Negativo,Positivo,INFORMATIVO,INFORMATIVO,Mantido: pergunta objetiva sobre integração via commit separado ou rejeição.,False,False,False,True,False,True
+Q063,Negativo (RoBERTa),49054,"@wilkinsona made me aware that I read the wrong line, sorry about that.","@wilkinsona me avisou que li a linha errada, desculpe por isso.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por leitura incorreta de linha apontada por outro participante.,False,False,True,True,False,False
+Q064,Negativo (RoBERTa),45379,"Sorry, that's an unanticipated side-effect of deleting the `4.0.x` branch as `main` is now building `4.0.0-SNAPSHOT`. If GitHub allows you to do so, could you please change the PR's base branch to `main` and then re-open it?","Desculpe, esse é um efeito colateral inesperado da exclusão do branch `4.0.x`, pois `main` agora está construindo `4.0.0-SNAPSHOT`. Se o GitHub permitir que você faça isso, você poderia alterar o branch base do PR para `main` e reabri-lo?",Negativo,Positivo,PROCESSUAL,PROCESSUAL,Mantido: instrução/pedido procedimental para alterar branch base e reabrir PR.,False,True,True,False,False,False
+Q065,Negativo (RoBERTa),47553,"@snicoll I'm sorry. I missed that conversation.
+","@snicoll, sinto muito. Senti falta dessa conversa.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por não ter acompanhado discussão anterior.,False,False,True,False,True,False
+Q066,Negativo (RoBERTa),44638,"It's unfortunate that the Kafka API is done this way, but I don't think this is the right place to fix the problem. Introducing the generics would complicate the code for no good reason. 
+
+The current situation is far from ideal but I'd rather open this against the Kafka project. ","É uma pena que a API Kafka seja feita dessa forma, mas não acho que este seja o lugar certo para resolver o problema. A introdução dos genéricos complicaria o código sem um bom motivo. 
+
+A situação atual está longe de ser ideal, mas prefiro abrir isso contra o projeto Kafka.",Negativo,Negativo,RECUSA,RECUSA,Mantido: recusa fixar ali para evitar complexidade com genéricos.,True,False,False,True,True,False
+Q067,Negativo (RoBERTa),46239,"I can't remember where we landed. Using `final` would stop subclassing, using a package private constructor would stop folks delegating. Perhaps it's a step too far.","Não me lembro onde pousamos. Usar `final` interromperia a subclasse, usar um construtor privado de pacote impediria a delegação de pessoas. Talvez seja um passo longe demais.",Negativo,Negativo,DEBATE,DEBATE,Mantido: ponderação técnica sobre final vs. construtor package-private.,False,True,True,False,False,False
+Q068,Negativo (RoBERTa),46467,@OrangeDoro I'm sorry but we're a small team and we aren't able to respond to requests such as yours.,"@OrangeDoro Sinto muito, mas somos uma equipe pequena e não podemos responder a solicitações como a sua.",Negativo,Neutro,RECUSA,RECUSA,Mantido: desculpa seguida de recusa/impossibilidade de atender ao pedido.,True,False,True,False,False,False
+Q069,Negativo (RoBERTa),47029,"> it is also worth renaming the global property from **""management.tracing.enabled""** to **""management.tracing.export.enabled""**.
+
+It's a breaking change, should it be deprecated first and removed in minor release later?","> também vale a pena renomear a propriedade global de **""management.tracing.enabled""** para **""management.tracing.export.enabled""**.
+
+É uma alteração significativa. Deve ser descontinuada primeiro e removida em uma versão secundária posteriormente?",Negativo,Positivo,DEBATE,DEBATE,Mantido: questionamento técnico sobre renomeação de propriedade e depreciação.,True,False,False,False,True,True
+Q070,Negativo (RoBERTa),46846,Tests work for me because `UTF-8` is default locale on my laptop 🤦 ,Os testes funcionam para mim porque `UTF-8` é o local padrão no meu laptop 🤦,Negativo,Neutro,DESCULPA,DESCULPA,Mantido: reconhecimento de particularidade de locale no ambiente local.,False,True,False,True,False,False
+Q071,Negativo (RoBERTa),45269,"Yes, I just hit that one as well as a bunch of test failures. I really messed up the merge of this one 😭! I'm trying to fix it up now. ","Sim, acabei de acertar esse, bem como um monte de falhas de teste. Eu estraguei muito a fusão dessa 😭! Estou tentando consertar isso agora.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: reconhecimento de falha/confusão no merge e tentativa de correção.,False,True,False,True,False,False
+Q072,Negativo (RoBERTa),46955,"Please stop submitting multiple PRs for a single change, this creates a lot of notifications for lots of people following this repository. You can always `git push` or `git push --force` to your branch to override changes.
+
+Given that this PR is merely deleting two empty lines (that I think are perfectly valid in a code sample for readability), I'm declining this change.","Pare de enviar vários PRs para uma única alteração, isso cria muitas notificações para muitas pessoas que seguem este repositório. Você sempre pode `git push` ou `git push --force` para sua ramificação para substituir as alterações.
+
+Dado que este PR está apenas excluindo duas linhas vazias (que considero perfeitamente válidas em um exemplo de código para facilitar a leitura), estou recusando essa alteração.",Negativo,Positivo,PROCESSUAL,RECUSA,Ajustado: recusa explícita da alteração prevalece sobre orientação de branch/push.,False,True,True,False,False,False
+Q073,Negativo (RoBERTa),45245,I'm not sure that it's worth investing much more in this failure analysis while it [only works in an English locale](https://github.com/spring-projects/spring-boot/issues/29918).,Não tenho certeza se vale a pena investir muito mais nessa análise de falhas enquanto ela [só funciona em inglês](https://github.com/spring-projects/spring-boot/issues/29918).,Negativo,Negativo,DEBATE,DEBATE,Mantido: avaliação técnica sobre custo/benefício de depuração restrita a locale.,False,False,False,False,False,True
+Q074,Negativo (RoBERTa),45723,"Sorry, I missed the comment on the issue","Desculpe, perdi o comentário sobre o assunto",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por não ter visto comentário na issue.,False,False,True,False,True,False
+Q075,Negativo (RoBERTa),44746,"Thanks for the PR, but I don't think we should do this. We made a mistake in #29010 as described in [this comment](https://github.com/spring-projects/spring-boot/pull/29010#issuecomment-1081654428) and aligning `@Name` with `@DefaultValue` would be a step in the wrong direction. I'm not sure we ever actually discussed removing `RECORD_COMPONENT` from `@DefaultValue`. I have labelled it for discussion now.","Obrigado pelo PR, mas não acho que devemos fazer isso. Cometemos um erro em #29010 conforme descrito [neste comentário](https://github.com/spring-projects/spring-boot/pull/29010#issuecomment -1081654428) e alinhar `@Name` com `@DefaultValue` seria um passo na direção errada. Não tenho certeza se já discutimos a remoção de `RECORD_COMPONENT` de `@DefaultValue`. Eu o rotulei para discussão agora.",Negativo,Negativo,RECUSA,RECUSA,Mantido: recusa a mudança por histórico anterior e marca para discussão.,False,True,False,True,True,True
+Q076,Negativo (RoBERTa),47317,"oh noes! I got the version wrong! It's a minor update! 
+`2.3.232` -> `2.4.240` 
+
+ouch, not sure you'll want it in 3.5 ?","ah, não! Eu entendi a versão errada! É uma pequena atualização! 
+`2.3.232` -> `2.4.240` 
+
+ai, não tenho certeza se você vai querer isso em 3.5?",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: reconhecimento de erro na versão informada.,False,True,False,True,False,False
+Q077,Negativo (RoBERTa),46167,"@ezimuel I don't think you mean to close this PR, isn't it? That happens when you create it from main and you force push which would close the PR. It's shame as we'd have liked to keep the conversation history...","@ezimuel Acho que você não pretende fechar esse PR, não é? Isso acontece quando você o cria a partir de main e força o push, o que fecharia o PR. É uma pena, pois gostaríamos de manter o histórico da conversa...",Negativo,Positivo,PROCESSUAL,PROCESSUAL,Mantido: alerta e explicação procedimental sobre force-push e fechamento de PR.,False,False,False,False,False,False
+Q078,Negativo (RoBERTa),46876,Sorry @nosan. I got confused by the merge you said would be complicated and mixed things up. I'll fix that right away.,Desculpe @nosan. Fiquei confuso com a fusão que você disse que seria complicada e confundiu as coisas. Vou consertar isso imediatamente.,Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por confusão no merge e aviso de correção imediata.,False,False,True,False,False,False
+Q079,Negativo (RoBERTa),46230,"I don't think this is a sane goal. It is already complicated for Spring Boot users to figure out the available options.
+
+We have tried to clarify things in https://github.com/spring-projects/spring-boot/issues/41227 (even if the reverse is not true) but if I understand correctly, this change will cause duplicate metrics and will disrupt OTel Java agent users.","Não creio que este seja um objetivo sensato. Já é complicado para os usuários do Spring Boot descobrir as opções disponíveis.
+
+Tentamos esclarecer as coisas em https://github.com/spring-projects/spring-boot/issues/41227 (mesmo que o inverso não seja verdadeiro), mas se bem entendi, essa mudança causará métricas duplicadas e interromperá os usuários do agente Java OTel.",Negativo,Negativo,DEBATE,DEBATE,Mantido: argumentação técnica sobre métricas duplicadas e impacto no agente OTel.,False,False,False,True,True,True
+Q080,Negativo (RoBERTa),44948,"@thecooldrop sorry, but for trivial changes like this we prefer to keep them out of the way. I took care of removing the class.","@thecooldrop, desculpe, mas para mudanças triviais como essa preferimos mantê-las fora do caminho. Eu cuidei de remover a classe.",Negativo,Positivo,RECUSA,RECUSA,Mantido: desculpa e recusa de contribuição trivial com remoção feita diretamente.,False,False,True,False,False,False
+Q081,Negativo (RoBERTa),47696,"Please don't paste screenshots, they aren't very helpful. What did you do locally for the command to succeed? It can't work as `version` and `hash` aren't provided. I want to make sure I am running the same as you.","Por favor, não cole capturas de tela, elas não são muito úteis. O que você fez localmente para que o comando fosse bem-sucedido? Não pode funcionar porque `versão` e `hash` não são fornecidos. Quero ter certeza de que estou executando o mesmo que você.",Negativo,Positivo,PROCESSUAL,PROCESSUAL,Mantido: orientação sobre evitar capturas de tela e informar valores executados.,False,True,False,False,False,False
+Q082,Negativo (RoBERTa),45853,"Oh, sorry @nosan, i missed your latest update and have implemented the same solution in https://github.com/spring-projects/spring-boot/commit/e2571a41bf2215cddcef9cfe0cccc42a70cec885.","Ah, desculpe @nosan, perdi sua atualização mais recente e implementei a mesma solução em https://github.com/spring-projects/spring-boot/commit/e2571a41bf2215cddcef9cfe0cccc42a70cec885.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa por não ter visto atualização recente e registro de commit.,False,False,True,False,True,True
+Q083,Negativo (RoBERTa),45582,"Indeed, my bad 👍  I close the ticket !","Na verdade, que pena 👍 eu fecho o ticket!",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: reconhecimento de erro próprio e fechamento do ticket.,False,False,False,True,True,False
+Q084,Negativo (RoBERTa),44652,"> I’m afraid we won’t add Ameria-based smoke tests to Spring Boot as it creates a cycle between the two projects.
+> 
+> Unfortunately, I am still not convinced about the auto-start change either. Arguably Tomcat is wrong at the moment as it is partially started whereas Undertow and Jetty are correct as neither starts at all when autostart is false. Your change moves Jetty closer to tomcat which is in the wrong direction.
+> 
+> Can we take a step back please? What’s the need for Jetty to be in a partially started state?
+
+With the Armeria connector we would like to forward the incoming requests to the Jetty servlet and let it process it, but we don't want Jetty to bind to a random port. Because Armeria exposes itself to the network instead of Jetty, everything must go through Armeria first. Currently behavior of Tomcat when port is set to -1 is what we are trying to achieve with Jetty.
+
+How can we make sure Jetty servlet can serve traffic over a custom connector but never expose itself to the external traffic? ","> Receio que não adicionaremos testes de fumaça baseados em Ameria ao Spring Boot, pois isso cria um ciclo entre os dois projetos.
+> 
+> Infelizmente, ainda não estou convencido sobre a alteração da inicialização automática. Indiscutivelmente, o Tomcat está errado no momento, pois foi parcialmente iniciado, enquanto Undertow e Jetty estão corretos, pois nenhum deles inicia quando a inicialização automática é falsa. Sua mudança aproxima o Jetty do Tomcat, que está na direção errada.
+> 
+> Podemos dar um passo para trás, por favor? Qual é a necessidade do Jetty estar parcialmente iniciado?
+
+Com o conector Armeria, gostaríamos de encaminhar as solicitações recebidas para o servlet Jetty e deixá-lo processá-las, mas não queremos que o Jetty se vincule a uma porta aleatória. Como a Armeria se expõe à rede em vez do Jetty, tudo deve passar primeiro pela Armeria. Atualmente, o comportamento do Tomcat quando a porta está definida como -1 é o que estamos tentando alcançar com o Jetty.
+
+Como podemos garantir que o servlet Jetty possa atender o tráfego por meio de um conector personalizado, mas nunca se expor ao tráfego externo?",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa/não convencimento sobre mudança e detalhamento técnico.,False,False,True,True,True,True
+Q085,Negativo (RoBERTa),47429,"Thanks for the suggestion, @danish-ali, but that's out of scope for this PR. I also don't think it would bring much benefit.","Obrigado pela sugestão, @danish-ali, mas isso está fora do escopo deste PR. Também não acho que traria muitos benefícios.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa sugestão por estar fora do escopo do PR.,False,False,False,False,True,False
+Q086,Negativo (RoBERTa),47949,Thanks for the PR but I don't think this is a good idea. This will hide a problem that will affect users rather than fixing it. We believe the problem's due to a Buildpacks change and have opened https://github.com/paketo-buildpacks/ubuntu-noble-base-images/issues/53.,"Obrigado pelo PR, mas não acho que seja uma boa ideia. Isso ocultará um problema que afetará os usuários, em vez de corrigi-lo. Acreditamos que o problema se deva a uma alteração nos Buildpacks e abrimos https://github.com/paketo-buildpacks/ubuntu-noble-base-images/issues/53.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa proposta por ocultar causa raiz e aponta issue externa.,False,True,False,False,True,True
+Q087,Negativo (RoBERTa),49454,"@mhdb96 thanks but things are a little backwards here. Infinispan, who provides a Spring Boot starter, did not offer a Spring Boot integration. It's an unfortunate chain of events but 16 was released too late to pick it up.
+
+As far as Inifinspan is concerned on our side, there is no notable problem. If you wish to benefit from their spring support, you'll have to override the version. We can consider the upgrade for 4.1 though and we don't need a PR for that.","@mhdb96 obrigado, mas as coisas estão um pouco atrasadas aqui. A Infinispan, que fornece um iniciador Spring Boot, não ofereceu uma integração Spring Boot. É uma cadeia de eventos infeliz, mas 16 foi lançado tarde demais para ser retomado.
+
+No que diz respeito ao Inifinspan do nosso lado, não há nenhum problema notável. Se você deseja se beneficiar do suporte do Spring, você terá que substituir a versão. Podemos considerar a atualização para 4.1 e não precisamos de um PR para isso.",Negativo,Positivo,RECUSA,RECUSA,Mantido: recusa PR por contexto de versão/integração e indicação de alternativa.,True,False,False,True,False,False
+Q088,Negativo (RoBERTa),46675,"EDIT: After writing my comment I saw issue [spring-cloud/spring-cloud-stream#3164](https://github.com/spring-cloud/spring-cloud-stream/issues/3164). Sorry for the noise.
+
+@snicoll @wilkinsona We found that the changes introduced here break supplying your own `StreamBuilderFactoryBeanConfigurer`.
+
+The documentation states:
+> There can only be one StreamsBuilderFactoryBeanConfigurer in the entire application.
+
+This is confirmed by the following code: [spring-cloud/spring-cloud-stream@37cf72ee:binders/kafka-binder/spring-cloud-stream-binder-kafka-streams/src/main/java/org/springframework/cloud/stream/binder/kafka/streams/KafkaStreamsBinderSupportAutoConfiguration.java#390](https://github.com/spring-cloud/spring-cloud-stream/blob/37cf72ee2ce37080d24cc9cf1059c2d251b49a13/binders/kafka-binder/spring-cloud-stream-binder-kafka-streams/src/main/java/org/springframework/cloud/stream/binder/kafka/streams/KafkaStreamsBinderSupportAutoConfiguration.java#L390)
+
+Using the `StreamsBuilderFactoryBeanConfigurer` for  configuring Kafka Streams metrics therefore breaks all applications that configure their own `StreamsBuilderFactoryBeanConfigurer`, i.e. for setting an uncaught exception handler.","EDITAR: Depois de escrever meu comentário, vi o problema [spring-cloud/spring-cloud-stream#3164](https://github.com/spring-cloud/spring-cloud-stream/issues/3164). Desculpe pelo barulho.
+
+@snicoll @wilkinsona Descobrimos que as alterações introduzidas aqui quebram o fornecimento de seu próprio `StreamBuilderFactoryBeanConfigurer`.
+
+A documentação afirma:
+> Só pode haver um StreamsBuilderFactoryBeanConfigurer em todo o aplicativo.
+
+Isso é confirmado pelo seguinte código: [spring-cloud/spring-cloud-stream@37cf72ee:binders/kafka-binder/spring-cloud-stream-binder-kafka-streams/src/main/java/org/springframework/cloud/stream/binder/kafka/streams/KafkaStreamsBinderSupportAutoConfiguration.java#390](https://github.com/spring-c alto/spring-cloud-stream/blob/37cf72ee2ce37080d24cc9cf1059c2d251b49a13/binders/kafka-binder/spring-cloud-stream-binder-kafka-st resmas/src/main/java/org/springframework/cloud/stream/binder/kafka/streams/KafkaStreamsBinderSupportAutoConfiguration.java#L390)
+
+Usar o `StreamsBuilderFactoryBeanConfigurer` para configurar as métricas do Kafka Streams, portanto, quebra todos os aplicativos que configuram seu próprio `StreamsBuilderFactoryBeanConfigurer`, ou seja, para definir um manipulador de exceção não capturado.",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa inicial seguida de apontamento técnico de quebra em configuração.,False,True,True,False,True,True
+Q089,Negativo (RoBERTa),48572,"Thanks for the efforts, but I think this is still a bit more verbose than we'd like. I've updated #47198 as a `team-only` issue as I think it will take a bit of back and forth to land on what we want. Sorry for the wasted effort.","Obrigado pelos esforços, mas acho que isso ainda é um pouco mais detalhado do que gostaríamos. Atualizei o # 47198 como um problema `somente para a equipe', pois acho que vai demorar um pouco para chegarmos ao que queremos. Desculpe pelo esforço desperdiçado.",Negativo,Neutro,RECUSA,RECUSA,Mantido: recusa da proposta por verbosidade e direcionamento para issue interna.,True,True,True,False,True,True
+Q090,Negativo (RoBERTa),49402,"Sorry, I don't understand what's the difference between this PR and 10bafa4d64e662c7d42872de54ab0ca0d3f1294a.","Desculpe, não entendo qual é a diferença entre este PR e 10bafa4d64e662c7d42872de54ab0ca0d3f1294a.",Negativo,Negativo,INFORMATIVO,INFORMATIVO,Mantido: pedido de esclarecimento sobre diferença entre PR e commit.,False,False,True,False,False,False
+Q091,Negativo (RoBERTa),48384,@huanghu Can you please stop opening these PRs. They cause a lot of noise for folks watching the repo.,@huanghu Você pode parar de abrir esses PRs. Eles causam muito barulho para quem assiste ao repo.,Negativo,Neutro,PROCESSUAL,PROCESSUAL,Mantido: pedido procedimental para evitar abertura repetida de PRs.,False,False,True,False,False,False
+Q092,Negativo (RoBERTa),44638,"I think this is wrong:
+```
+ ConcurrentKafkaListenerContainerFactoryConfigurer<String, GenericRecord> configurer = new ConcurrentKafkaListenerContainerFactoryConfigurer<>();
+```
+There is no need in creating this object manually, rather do this:
+```
+ @Bean
+    public ConcurrentKafkaListenerContainerFactory<String, GenericRecord> buildFactory(ConcurrentKafkaListenerContainerFactoryConfigurer configurer) {
+        var buildProperties = this.kafkaProperties.buildConsumerProperties(null);
+
+        DefaultKafkaConsumerFactory<String, Object> consumerFactory =
+                new DefaultKafkaConsumerFactory<>(buildProperties, new StringDeserializer(), new ErrorHandlingDeserializer<>(new KafkaAvroDeserializer()));
+
+        ConcurrentKafkaListenerContainerFactory<String, GenericRecord> factory =
+                new ConcurrentKafkaListenerContainerFactory<>();
+
+        configurer.configure(factory, consumerFactory);
+
+        return factory;
+    }
+```
+
+I agree with @snicoll , that those generics for key/value on all the Apache Kafka API is painful and useless.
+
+Tell us, please, why current `ConcurrentKafkaListenerContainerFactoryConfigurer` API is out of use for you?","Eu acho que isso está errado:
+```
+ ConcurrentKafkaListenerContainerFactoryConfigurer<String, GenericRecord> configurador = new ConcurrentKafkaListenerContainerFactoryConfigurer<>();
+```
+Não há necessidade de criar este objeto manualmente, faça o seguinte:
+```
+ @Bean
+    public ConcurrentKafkaListenerContainerFactory<String, GenericRecord> buildFactory(ConcurrentKafkaListenerContainerFactoryConfigurer configurador) {
+        var buildProperties = this.kafkaProperties.buildConsumerProperties(null);
+
+        DefaultKafkaConsumerFactory<String, Object> consumerFactory =
+                novo DefaultKafkaConsumerFactory<>(buildProperties, novo StringDeserializer(), novo ErrorHandlingDeserializer<>(novo KafkaAvroDeserializer()));
+
+        ConcurrentKafkaListenerContainerFactory<String, GenericRecord> fábrica =
+                new ConcurrentKafkaListenerContainerFactory<>();
+
+        configurer.configure(fábrica,consumidorFactory);
+
+        fábrica de retorno;
+    }
+```
+
+Concordo com @snicoll que esses genéricos para chave/valor em toda a API Apache Kafka são dolorosos e inúteis.
+
+Diga-nos, por favor, por que a API `ConcurrentKafkaListenerContainerFactoryConfigurer` atual está fora de uso para você?",Negativo,Negativo,DEBATE,DEBATE,Mantido: crítica técnica com exemplo de código e pergunta sobre uso da API.,False,True,False,True,False,False
+Q093,Negativo (RoBERTa),44965,"Yeah, I am really sorry, I will take care of it. I will change the code after I get assigned. 
+I will comment on it to assign me. 
+Thank you.","Sim, sinto muito, vou cuidar disso. Alterarei o código depois de ser atribuído. 
+Vou comentar sobre isso para me atribuir. 
+Obrigado.",Negativo,Positivo,DESCULPA,DESCULPA,Mantido: desculpa e compromisso de assumir/ajustar após atribuição.,False,False,True,False,False,False
+Q094,Negativo (RoBERTa),44652,"> As this discussion has shown, the ""auto-start"" feature is a bit of a mess at the moment. I've opened #44656 to review things. Until that's been done, I don't think we should expose `isAutoStart()` as public API as it may be heading in the wrong direction and making things worse.
+> 
+> I'd really like to fully explore the approach of removing the server's connector(s). As far as I know, that should get things into the state that you want and it can already be achieved with the existing public API. @Dogacel said above that it didn't work and Jetty still listened on a random port. I'd like to see an example of that so that we can figure out what's going on. We can then take things from there and see what needs to be done to support Armeria's needs.
+
+I have tested it again, I am not sure what I have changed between those two test runs but it worked as @ikhoon mentioned. As he mentioned, making `handleDeferredInitialize` a public method could fix it on Armeria's side. (ditto with Tomcat)","> Como esta discussão mostrou, o recurso de “inicialização automática” está um pouco confuso no momento. Abri #44656 para revisar as coisas. Até que isso seja feito, não acho que devemos expor `isAutoStart()` como API pública, pois pode estar indo na direção errada e piorando as coisas.
+> 
+> Eu realmente gostaria de explorar completamente a abordagem de remoção do(s) conector(es) do servidor. Pelo que eu sei, isso deve levar as coisas ao estado desejado e isso já pode ser alcançado com a API pública existente. @Dogacel disse acima que não funcionou e Jetty ainda escutava em uma porta aleatória. Eu gostaria de ver um exemplo disso para que possamos descobrir o que está acontecendo. Poderemos então partir daí e ver o que precisa ser feito para apoiar as necessidades da Arméria.
+
+Eu testei novamente, não tenho certeza do que mudei entre esses dois testes, mas funcionou como @ikhoon mencionou. Como ele mencionou, tornar `handleDeferredInitialize` um método público poderia resolver o problema do lado da Armeria. (idem com Tomcat)",Negativo,Negativo,DEBATE,DEBATE,Mantido: atualização de testes e discussão técnica sobre inicialização/método.,True,True,False,True,True,True
+Q095,Negativo (RoBERTa),44660,Sadly this will not really help the jetty project to test new release with spring projects :(,"Infelizmente, isso não ajudará muito o projeto jetty a testar o novo lançamento com projetos de primavera :(",Negativo,Negativo,DEBATE,DESCULPA,Ajustado: expressa lamento sobre impacto sem debate técnico propositivo.,False,False,False,True,False,False
+Q096,Negativo (RoBERTa),48630,I don't have a strong opinion in either direction.,Não tenho uma opinião forte em nenhuma direção.,Negativo,Negativo,DEBATE,INFORMATIVO,Ajustado: manifesta neutralidade/ausência de opinião em vez de argumentar.,False,False,False,False,False,False
+Q097,Negativo (RoBERTa),45796,Closing due to the lack of feedback.,Fechando por falta de feedback.,Negativo,Negativo,ENCERRAMENTO,ENCERRAMENTO,Mantido: encerramento por falta de retorno.,False,False,False,False,False,False
+Q098,Negativo (RoBERTa),45008,"So sorry can we close this, was supposed to PR this onto a fork","Sinto muito, podemos fechar isso, era para fazer PR em um garfo",Negativo,Negativo,DESCULPA,DESCULPA,Mantido: desculpa e pedido de fechamento por PR direcionado a fork incorreto.,False,False,True,False,False,False
+Q099,Negativo (RoBERTa),48694,"Yes, I'm sorry—it is related, but it targets a completely different area now. Maybe you're not aware of the capabilities of the tool and the issues I’m referring to.
+
+From styling to actual migration, these are things Checkstyle is not capable of and are instead achieved with another tool targeting a different dimension of consistency. This is actually something you are arguing for and doing well. So the arguments align on the principle level, but not on the tooling and priority scope.
+
+Nothing for bad this is my last effort so far.","Sim, sinto muito – está relacionado, mas agora visa uma área completamente diferente. Talvez você não esteja ciente dos recursos da ferramenta e dos problemas aos quais me refiro.
+
+Do estilo à migração real, essas são coisas de que o Checkstyle não é capaz e, em vez disso, são alcançadas com outra ferramenta que visa uma dimensão diferente de consistência. Na verdade, isso é algo que você está defendendo e fazendo bem. Portanto, os argumentos se alinham no nível dos princípios, mas não no âmbito das ferramentas e das prioridades.
+
+Nada de ruim, este é meu último esforço até agora.",Negativo,Negativo,CONFLITO,DEBATE,Ajustado: compara escopos técnicos de ferramentas e aponta convergência de princípios.,True,True,True,False,False,False
+Q100,Negativo (RoBERTa),46774,"@deejay1 rebasing such change in older branches is really painful and it'd be ten times faster to make the change myself, but I'd like you to keep your contribution if you're willing to do this again. 
+
+Can you please make this change against `3.4.x`? ","@deejay1 refazer essa mudança em ramos mais antigos é realmente doloroso e seria dez vezes mais rápido fazer a mudança sozinho, mas gostaria que você mantivesse sua contribuição se estiver disposto a fazer isso novamente. 
+
+Você pode fazer essa alteração em `3.4.x`?",Negativo,Positivo,PROCESSUAL,PROCESSUAL,Mantido: solicitação de rebase/adequação para branch 3.4.x.,False,True,False,True,False,False
