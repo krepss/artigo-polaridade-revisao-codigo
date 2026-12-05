@@ -1,0 +1,10 @@
+# Versões informadas no artigo (instaladas em dez/2026; a execução original ocorreu em mar/2026, sem registro das versões)
+PyGithub
+pandas
+scipy
+scikit-learn
+numpy
+torch
+transformers==5.24.0
+vaderSentiment==3.3.2
+deep-translator==1.11.4
